@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Inventory Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Inventory Management</h1>
+
+        <form id="inventoryForm">
+            <input type="hidden" id="editIndex">
+
+            <input type="text" id="name" placeholder="Product Name" required>
+
+            <div class="custom-dropdown">
+                <div class="dropdown-selected" id="dropdownSelected">
+                    Select Category
+                </div>
+
+                <div class="dropdown-options" id="dropdownOptions">
+                    <div class="option">Electronics</div>
+                    <div class="option">Fashion</div>
+                    <div class="option">Home</div>
+                    <div class="option">Books</div>
+                    <div class="option">Sports</div>
+                    <div class="option">Beauty</div>
+                </div>
+            </div>
+
+            <input type="hidden" id="category" required>
+
+            <input type="number" id="price" placeholder="Price" required>
+            <input type="number" id="quantity" placeholder="Quantity" required>
+            <input type="text" id="supplier" placeholder="Supplier" required>
+            <input type="text" id="sku" placeholder="SKU Code" required>
+            <input type="date" id="date" required>
+
+            <button type="submit" id="submitBtn">Add Product</button>
+        </form>
+
+        <div id="cardContainer" class="card-container"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
